@@ -1,7 +1,7 @@
 <a href="https://subbireddyv.github.io">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<img alt="Subbi Reddy Velagala, backend and AI engineer" src="assets/banner-light.svg" width="100%">
+<img alt="Subbi Reddy Velagala, software engineer" src="assets/banner-light.svg" width="100%">
 </picture>
 </a>
 
